@@ -1,0 +1,8 @@
+{
+  "scope": "Zigbee ZCL 家庭设备属性帧解析，支持 Bool(0x10)/U8(0x20)/U16(0x21)/S16(0x29) 类型解码与负载长度校验。",
+  "domain": "4 种 ZCL 数据类型、不支持类型与截断帧共 16 组 Zigbee 属性验证。",
+  "mutant": [
+    "    if dtype == 41 { // S16",
+    "    if dtype == 42 { // S16"
+  ]
+}
