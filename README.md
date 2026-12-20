@@ -1,6 +1,6 @@
 # k-iot-zigbee
 
-K1863 · 家庭设备属性 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1863 · 家庭设备属性 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Zigbee ZCL 家庭设备属性帧解析，支持 Bool(0x10)/U8(0x20)/U16(0x21)/S16(0x29) 类型解码与负载长度校验。
 
@@ -11,7 +11,7 @@ Zigbee ZCL 家庭设备属性帧解析，支持 Bool(0x10)/U8(0x20)/U16(0x21)/S1
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import iot_zigbee;`：
 
 ```sh
-k add kense-labs/k-iot-zigbee --version "^0.1.0"
+k add kense-labs/k-iot-zigbee --version "^0.1.1"
 k lock
 k audit
 ```
