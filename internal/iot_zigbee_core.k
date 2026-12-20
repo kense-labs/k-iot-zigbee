@@ -1,4 +1,4 @@
-namespace core;
+namespace iot_zigbee_core;
 
 import std;
 
