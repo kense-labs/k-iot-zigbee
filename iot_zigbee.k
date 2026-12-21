@@ -11,13 +11,13 @@ struct ZclAttribute {
     value:   i64  = 0,
 }
 
-fn zigbee_diagnostic(rc: i64) -> const u8[:] {
+inline fn zigbee_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "truncated_zcl_attribute_frame"; }
     return "unsupported_zcl_data_type";
 }
 
-fn parse_attribute(buf: const u8[:]) -> ZclAttribute {
+inline fn parse_attribute(buf: const u8[:]) -> ZclAttribute {
     // [0..2]=attr_id LE, [2]=dtype (16=bool, 32=u8, 33=u16, 41=s16), [3..]=val
     if buf.len < 4 {
         return ZclAttribute { ok: false, rc: 1, .. };
